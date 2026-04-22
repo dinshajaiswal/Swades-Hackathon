@@ -1,0 +1,21 @@
+[6n[?9001h[?1004h[m]0;C:\WINDOWS\system32\cmd.exe[?25h]0;npm]0;npm run build[?25l
+> web@0.1.0 build
+> next build[5;1H[?25h[K]0;C:\WINDOWS\system32\cmd.exe ❌ Invalid environment variables: [
+  {
+    expected: [32m'string'[m,
+    code: [32m'invalid_type'[m,
+    path: [ [32m'NEXT_PUBLIC_SERVER_URL' [m],
+    message: [32m'Invalid input: expected string, received undefined'[m
+  }
+]
+[?25l[31m[1m⨯[m Failed to load next.config.ts, see more info here https://nextjs.org/docs/messages/next-config-error[15;1H> Build error occurred
+Error: Invalid environment variables
+    at Object.<anonymous> (D:\hackathon\Swades-AI-Hackathon\packages\env\src\web.ts:13:38)
+[?25h[1mnpm[22m [31merror [mLifecycle script `build` failed with error:[K
+[1mnpm[22m [31merror [94mcode [33m1[K[m
+[1mnpm[22m [31merror [94mpath [mD:\hackathon\Swades-AI-Hackathon\apps\web[K
+[1mnpm[22m [31merror [94mworkspace [mweb@0.1.0[K
+[1mnpm[22m [31merror [94mlocation [mD:\hackathon\Swades-AI-Hackathon\apps\web[K
+[1mnpm[22m [31merror [mcommand failed[K
+[1mnpm[22m [31merror [94mcommand [mC:\WINDOWS\system32\cmd.exe /d /s /c next build[K
+[?9001l[?1004l

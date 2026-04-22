@@ -1,0 +1,13 @@
+[6n[?9001h[?1004h[m]0;C:\WINDOWS\system32\cmd.exe[?25h]0;npm]0;npm run build[?25l
+> build
+> tsdown[5;1H[?25h[K]0;C:\WINDOWS\system32\cmd.exe [34mℹ [mtsdown [2mv0.16.8[22m powered by rolldown [2mv1.0.0-beta.52
+[22m[34mℹ [mUsing tsdown config: [4mD:\hackathon\Swades-AI-Hackathon\apps\server\tsdown.config.ts
+[24m(node:36316) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)[34m
+ℹ [mentry: [34msrc\index.ts
+ℹ [mtsconfig: [34mtsconfig.json
+ℹ [mBuild start
+[34mℹ [m[2mdist\[22m[1mindex.mjs[22m  [2m3.81 kB[22m [2m│ gzip: 1.51 kB
+[22m[34mℹ [m1 files, total: 3.81 kB[32m
+✔ [mBuild complete in [32m108ms
+[m[K[?9001l[?1004l
